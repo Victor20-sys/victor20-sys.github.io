@@ -16,3 +16,5 @@ description: >
 theme: jekyll-theme-minimal
 
 show_downloads: false
+
+logo: /profile.jpg
