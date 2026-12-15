@@ -1,7 +1,7 @@
 
 # Data Analytics & Business Intelligence Portfolio
 
-## Project 1 — NHS Elective Care Performance Analysis
+## NHS Elective Care Performance Analysis
 
 ### Project Overview
 
