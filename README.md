@@ -49,13 +49,40 @@ Descriptive, diagnostic, predictive and prescriptive analytical techniques were 
 - General Surgery recorded the highest volume of pathways exceeding 18 weeks.
 - Decision-to-treatment had the longest average duration among the pathway stages examined.
 
+
 ### Dashboard Overview
 
-#### Executive Overview
+#### Microsoft Excel — Analytical Solution
 
-#### Operational Performance
+The Excel solution demonstrates data preparation, statistical analysis, performance benchmarking, forecasting and financial scenario modelling.
 
-#### Equity, Recovery & Improvement
+##### Executive Overview
+
+![Excel Executive Overview](excel-executive-overview.png)
+
+##### Performance Improvement
+
+![Excel Performance Improvement](excel-performance-improvement.png)
+
+---
+
+#### Microsoft Power BI — Business Intelligence Solution
+
+The Power BI solution extends the analysis through relational data modelling, DAX calculations, interactive visualisations, dynamic filtering and recovery scenario analysis.
+
+##### Executive Overview
+
+![Power BI Executive Overview](powerbi-executive-overview.png)
+
+##### Operational Performance
+
+![Power BI Operational Performance](powerbi-operational-performance.png)
+
+##### Equity, Recovery & Improvement
+
+![Power BI Equity and Recovery](powerbi-equity-recovery.png)
+
+---
 
 ### Recommendations
 
